@@ -1,0 +1,137 @@
+Category_clean,SubCategory_clean,Instructors,avg_rating,course_count
+Arts and Humanities,History,A/Professor Iain Hay,4.8,1
+Arts and Humanities,History,Bettina Aptheker,4.8,1
+Arts and Humanities,History,Chelsea Vowel,4.8,1
+Arts and Humanities,Music and Art,Esq.,4.9,3
+Arts and Humanities,Music and Art,John P. Kellogg,4.9,3
+Arts and Humanities,Music and Art,Alex Roediger,4.9,1
+Arts and Humanities,Philosophy,Peter Struck,4.8,1
+Arts and Humanities,Philosophy,Dr.  Dave Ward,4.7,1
+Arts and Humanities,Philosophy,Dr. Walter  Sinnott-Armstrong,4.6,5
+Business,Business Essentials,Barry Nalebuff,4.9,1
+Business,Business Essentials,Professor Yvonne Breyer,4.9,1
+Business,Business Essentials,Nicky Bull,4.85,12
+Business,Business Strategy,Gies College of Business,4.9,1
+Business,Business Strategy,University of Illinois,4.9,1
+Business,Business Strategy,John Kim,4.8,5
+Business,Entrepreneurship,Nader Tavassoli,4.9,1
+Business,Entrepreneurship,Thomas E. Parkinson,4.8,2
+Business,Entrepreneurship,David Hsu,4.8,1
+Business,Finance,Cam Harvey,4.833333333333333,6
+Business,Finance,Miguel Antón,4.824999999999999,4
+Business,Finance,Marc Badia,4.8,4
+Business,Leadership and Management,Vishal Gupta,5.0,1
+Business,Leadership and Management,Professor Jaco Lok,4.9,2
+Business,Leadership and Management,Associate Professor Edward Wray-Bliss,4.9,1
+Business,Marketing,Barbara E. Kahn,4.833333333333333,3
+Business,Marketing,Jean Manuel Izaret,4.8,6
+Business,Marketing,Andrea Rurale,4.8,1
+Computer Science,Algorithms,Shimon Schocken,4.9,1
+Computer Science,Algorithms,Charlie Nuttelman,4.819999999999999,5
+Computer Science,Algorithms,Shree Nayar,4.816666666666666,6
+Computer Science,Computer Security and Networks,Chris Mitchell,4.8,1
+Computer Science,Computer Security and Networks,Dan Boneh,4.8,1
+Computer Science,Computer Security and Networks,EC-Council,4.75,2
+Computer Science,Design and Product,Google Career Certificates,4.808333333333333,12
+Computer Science,Design and Product,Antonio Cangiano,4.8,2
+Computer Science,Design and Product,Predrag Klasnja,4.8,2
+Computer Science,Mobile and Web Development,William Mead,4.76,5
+Computer Science,Mobile and Web Development,Colleen van Lent,4.75,6
+Computer Science,Mobile and Web Development,Ph.D.,4.75,6
+Computer Science,Software Development,John Rofrano,4.828571428571428,7
+Computer Science,Software Development,Akos Ledeczi,4.8,4
+Computer Science,Software Development,Joe Warren,4.8,4
+Data Science,Data Analysis,Ashish Khandelwal,4.9,1
+Data Science,Data Analysis,Don Boyes,4.9,1
+Data Science,Data Analysis,Douglas B. Laney,4.9,1
+Data Science,Machine Learning,Kartik Hosanagar,4.9,2
+Data Science,Machine Learning,Aarti Bagul,4.9,1
+Data Science,Machine Learning,Geoff Ladwig,4.9,1
+Data Science,Probability and Statistics,Google Career Certificates,4.9,1
+Data Science,Probability and Statistics,Mine Çetinkaya-Rundel,4.8,1
+Data Science,Probability and Statistics,Matthew Heiner,4.75,2
+Health,Animal Health,Chris J. Mortensen,4.9,1
+Health,Animal Health,Claudia Sonder,4.9,1
+Health,Animal Health,DVM,4.9,1
+Health,Basic Science,Dr. Kristin Sainani,4.9,1
+Health,Basic Science,Dr. Maya Evenden,4.9,1
+Health,Basic Science,Haley Axelrod,4.9,1
+Health,Biology,PhD,4.4,5
+Health,Biology,Avi Maayan,4.4,1
+Health,Biology,Eric Sobie,4.4,1
+Health,Health Informatics,Nigam Shah,4.8,2
+Health,Health Informatics,(R) (M) (QM),4.8,1
+Health,Health Informatics,CIIP,4.8,1
+Health,Healthcare Management,Theodore Ruger,4.85,2
+Health,Healthcare Management,R. Polk Wagner,4.8,2
+Health,Healthcare Management,Angus Corbett,4.8,1
+Health,Nutrition,Juan Luis Carrillo Toscano,4.8,1
+Health,Nutrition,Prof. Dr. Berthold Koletzko,4.8,1
+Health,Nutrition,Maya Adam,4.771428571428572,7
+Health,Patient Care,Amy Taylor,4.85,2
+Health,Patient Care,Mary Kohn,4.85,2
+Health,Patient Care,Regina Fink,4.819999999999999,5
+Health,Psychology,ABPP,4.9,1
+Health,Psychology,Alan E. Kazdin,4.9,1
+Health,Psychology,Edouard Gentaz,4.9,1
+Health,Public Health,Anne Firth Murray,4.9,1
+Health,Public Health,Christine Gold,4.85,2
+Health,Public Health,Alma Moon Novotny,4.8,1
+Health,Research,Leonard E. White,4.9,1
+Health,Research,Ph.D.,4.9,1
+Health,Research,DNP,4.8,4
+Information Technology,Cloud Computing,Bill Miller,4.85,2
+Information Technology,Cloud Computing,Chris Caillouet,4.8,1
+Information Technology,Cloud Computing,Skills Network,4.8,1
+Information Technology,Data Management,Ken Reily,4.8,1
+Information Technology,Data Management,Di Wu,4.7,3
+Information Technology,Data Management,Alan Paradise,4.7,1
+Information Technology,Networking,Google Cloud Training,4.8,3
+Information Technology,Networking,Google Career Certificates,4.7,1
+Information Technology,Networking,Skills Network,4.7,1
+Information Technology,Security,Skills Network,4.9,1
+Information Technology,Security,CDP,4.816666666666667,6
+Information Technology,Security,Herbert J. Mattord,4.816666666666667,6
+Information Technology,Support and Operations,Google,4.9,1
+Information Technology,Support and Operations,Jason Chan,4.8,2
+Information Technology,Support and Operations,Rav Ahuja,4.8,2
+Language Learning,Learning English,Rachel Fernandez,4.9,5
+Language Learning,Learning English,Dr. Justin Shewell,4.9,2
+Language Learning,Learning English,Dr. Shane Dixon,4.9,2
+Language Learning,Other Languages,Seung Hae Kang,4.9,1
+Language Learning,Other Languages,YU Bin,4.85,2
+Language Learning,Other Languages,Wang Jun,4.8,5
+Math and Logic,Math and Logic,Jeffrey R. Chasnov,4.883333333333334,6
+Math and Logic,Math and Logic,Joseph W. Cutrone,4.8,4
+Math and Logic,Math and Logic,David Easdown,4.8,1
+Personal Development,Personal Development,Laurie Santos,4.9,2
+Personal Development,Personal Development,Dr. Matt McGarrity,4.8,4
+Personal Development,Personal Development,Patricia Benítez Corona,4.8,2
+Physical Science and Engineering,Chemistry,Prof. Dorian A. Canelas,4.7,2
+Physical Science and Engineering,Electrical Engineering,Amanda  Wang,4.833333333333333,3
+Physical Science and Engineering,Electrical Engineering,Brandon Armstrong,4.8,1
+Physical Science and Engineering,Electrical Engineering,Isaac Bruss,4.8,1
+Physical Science and Engineering,Environmental Science and Sustainability,Don Boyes,4.9,4
+Physical Science and Engineering,Environmental Science and Sustainability,Scott Solomon,4.833333333333333,3
+Physical Science and Engineering,Environmental Science and Sustainability,Nick Santos,4.82,5
+Physical Science and Engineering,Mechanical Engineering,Kevin Lynch,4.8,7
+Physical Science and Engineering,Mechanical Engineering,Dr. Wayne Whiteman,4.8,1
+Physical Science and Engineering,Mechanical Engineering,Guenter W. Hein,4.8,1
+Physical Science and Engineering,Physics and Astronomy,Larry Randles Lagerstrom,4.9,1
+Physical Science and Engineering,Physics and Astronomy,Chris Impey,4.8,1
+Physical Science and Engineering,Physics and Astronomy,Eric Poquillon,4.779999999999999,5
+Physical Science and Engineering,Research Methods,Nicholas James Provart,4.8,2
+Physical Science and Engineering,Research Methods,Annemarie Zand Scholten,4.7,1
+Physical Science and Engineering,Research Methods,Heiner Igel,4.7,1
+Social Sciences,Economics,Perry G Mehrling,4.9,1
+Social Sciences,Economics,Dr. José J. Vázquez-Cognet,4.8,1
+Social Sciences,Economics,Robert Shiller,4.8,1
+Social Sciences,Education,Beth Rogowsky,5.0,1
+Social Sciences,Education,David Joyner,5.0,1
+Social Sciences,Education,Dr. Terrence Sejnowski,5.0,1
+Social Sciences,Governance and Society,Ian Shapiro,4.9,1
+Social Sciences,Governance and Society,Claudia Useche,4.88,5
+Social Sciences,Governance and Society,Agustín Sarría,4.8,1
+Social Sciences,Law,Christopher Millard,4.933333333333334,3
+Social Sciences,Law,Angelica Ericsson,4.9,1
+Social Sciences,Law,Anna Wiberg,4.9,1
